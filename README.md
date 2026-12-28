@@ -1,6 +1,6 @@
 # Precious Ajibola | VeyronShade
 
-Civil Engineer transitioning into cybersecurity, with a current focus on building the foundations required for a **L1 SOC Analyst / Blue Team** role.
+Civil Engineer transitioning into cybersecurity, with a current focus on building the foundations required for a **SOC Analyst / Blue Team** role.
 
 I am especially interested in how systems communicate, how security controls interact with those systems, and how technical evidence can be used to understand what happened. I document what I learn through hands-on labs, experiments, code, and technical write-ups.
 
@@ -37,5 +37,5 @@ Completed training and certification evidence is organized inside my cybersecuri
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/precious-ajibola-b086ab173)
-- [X / Twitter — @veyronshade](https://x.com/veyronshade)
-- [TryHackMe — VeyronShade](https://tryhackme.com/p/VeyronShade)
+- [X / Twitter- @veyronshade](https://x.com/veyronshade)
+- [TryHackMe- VeyronShade](https://tryhackme.com/p/VeyronShade)
