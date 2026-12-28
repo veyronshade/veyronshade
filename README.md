@@ -14,11 +14,13 @@ I am especially interested in how systems communicate, how security controls int
 
 ## Selected Work
 
-| Repository | What it shows |
+| Repository / Project | What it shows |
 |---|---|
 | [networking-fundamentals](https://github.com/veyronshade/networking-fundamentals) | Networking notes, explanations, screenshots and practical evidence |
 | [python-learning-process](https://github.com/veyronshade/python-learning-process) | Python learning progression and mini-projects |
 | [IPv4 Octet Validator](https://github.com/veyronshade/python-learning-process/tree/main/mini-projects/ipv4_octet_validator) | A small Python project connecting programming practice with IPv4 addressing logic |
+| [Router Configuration Parser](https://github.com/veyronshade/python-learning-process/tree/main/mini-projects/router_config_parser) | Extracting IPv4 addresses from a mock router configuration file using Python |
+| [Authentication Log Parser](https://github.com/veyronshade/python-learning-process/tree/main/mini-projects/auth_log_parser) | Filtering failed authentication events and extracting associated source IP addresses using Python |
 | [tryhackme-writeups](https://github.com/veyronshade/tryhackme-writeups) | Learning notes and reflections from TryHackMe work |
 | [soc-password-fortification](https://github.com/veyronshade/soc-password-fortification) | Password-security project and supporting code |
 
